@@ -9,4 +9,10 @@ let surname = "Smith";
 const isActive2748 = true;
 
 
-let addRemoute = 'Hello from remote repo'
+
+const funAddRemoute = () => {
+  return "Hello from remote repo";
+};
+
+const PI = 3.141592653589793
+;
